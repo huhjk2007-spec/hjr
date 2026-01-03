@@ -1,0 +1,2 @@
+C:\Users\SlayerPro\Documents\E-Files 2023\EliteFiles-Released Version 1.2\Sources\SourceClient\Client\scriptLib\Release\scriptLib.lib
+C:\Users\USER\Desktop\src_client\New folder\DumpProto\Sources\SourceClient\Client\scriptLib\Release\scriptLib.lib

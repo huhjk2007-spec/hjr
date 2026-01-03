@@ -1,0 +1,2 @@
+D:\WARLand\src_client\client\CWebBrowser\Release\CWebBrowser.lib
+C:\Users\USER\Desktop\src_client\client\CWebBrowser\Release\CWebBrowser.lib

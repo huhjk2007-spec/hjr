@@ -1,0 +1,16 @@
+*
+!*.vcxproj
+!*.sln
+!*.txt
+!*.hpp
+!*.h
+!*.cpp
+!*/
+!*/
+!*.cpp
+!*.h
+!*.hpp
+!*.txt
+!*.sln
+!*.vcxproj
+!.gitignore
